@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "baranboost",
+  "version": "${version}",
+  "name": "BaranBoost",
+  "description": "A lightweight client-side optimization mod with configurable particle reduction.",
+  "authors": ["BaranBoost"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.baranboost.BaranBoostClient"]
+  },
+  "mixins": [
+    "baranboost.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
