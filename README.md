@@ -11,3 +11,5 @@ Builds are produced by GitHub Actions.
 
 
 Initial source commit is complete. CI should build the current branch head.
+
+CI recovery branch: checkout now fetches full branch history.
